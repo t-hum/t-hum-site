@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1RM計算ツール・早見表｜ベンチプレスなどのMAX重量を回数から推定</title>
+<meta name="description" content="持ち上げた重量と回数を入れるだけで、1RM（1回だけ挙げられる最大重量）の目安がわかる無料の計算ツール。ベンチプレス・スクワット・デッドリフトに使える早見表つき。">
+<link rel="canonical" href="https://t-hum.com/trainingnote/1rm/">
+<link rel="icon" href="/trainingnote/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1RM計算ツール・早見表｜ベンチプレスなどのMAX重量を回数から推定">
+<meta property="og:description" content="持ち上げた重量と回数を入れるだけで、1RM（1回だけ挙げられる最大重量）の目安がわかる無料の計算ツール。ベンチプレス・スクワット・デッドリフトに使える早見表つき。">
+<meta property="og:url" content="https://t-hum.com/trainingnote/1rm/">
+<meta property="og:image" content="https://t-hum.com/trainingnote/icon.png">
+<meta name="apple-itunes-app" content="app-id=6763490818">
+<style>
+:root{--ink:#1d1d1f;--sub:#5f6368;--line:#d9dcdf;--paper:#fff;--accent:#14788b;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--ink:#ececee;--sub:#a3a7ac;--line:#3a3d41;--paper:#161718;--accent:#5cc7da}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}
+main,footer{max-width:680px;margin:0 auto;padding:32px 20px}
+a{color:var(--accent)}
+h1{font-size:28px;line-height:1.4;margin:0 0 12px;text-wrap:balance}
+h2{font-size:20px;margin:40px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:20px 0 4px}
+p{margin:0 0 12px}
+.sub,footer{color:var(--sub);font-size:14px}
+.icon{width:84px;height:84px;border-radius:19px;display:block;margin-bottom:20px}
+.cta{display:inline-block;background:var(--accent);color:var(--paper);text-decoration:none;font-weight:600;padding:12px 24px;border-radius:999px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}
+form{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0}
+label{font-size:14px;color:var(--sub)}
+input{display:block;font:inherit;font-size:20px;width:130px;padding:8px 12px;margin-top:4px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+output{display:block;font-size:32px;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<h1>1RM（MAX）計算ツール</h1>
+<p>持ち上げた重量と回数から、1回だけ挙げられる最大重量（1RM）の目安を計算します。</p>
+<form id="f"><label>重量（kg）<input id="w" type="number" inputmode="decimal" min="0" step="0.5" value="60"></label><label>回数<input id="r" type="number" inputmode="numeric" min="1" max="30" value="10"></label></form>
+<p>推定1RM <output id="o" for="w r">80.0kg</output></p>
+<h2>計算式</h2>
+<p>Epley 式を使っています。<strong>1RM ＝ 重量 ×（1 ＋ 回数 ÷ 30）</strong>。1回だけ挙げた重量は、そのまま1RMとします。</p>
+<p>たとえば 60kg を 10回なら、60 ×（1 ＋ 10 ÷ 30）＝ 80kg です。回数が多いほど誤差が大きくなるため、10回以下の記録で計算するのがおすすめです。あくまで目安として使い、高重量に挑むときは補助者やセーフティバーを用意してください。</p>
+<h2>1RM 早見表（kg）</h2>
+<div class="scroll"><table><thead><tr><th>重量</th><th>1回</th><th>2回</th><th>3回</th><th>5回</th><th>8回</th><th>10回</th><th>12回</th></tr></thead><tbody><tr><td>40kg</td><td>40</td><td>43</td><td>44</td><td>47</td><td>51</td><td>53</td><td>56</td></tr><tr><td>50kg</td><td>50</td><td>53</td><td>55</td><td>58</td><td>63</td><td>67</td><td>70</td></tr><tr><td>60kg</td><td>60</td><td>64</td><td>66</td><td>70</td><td>76</td><td>80</td><td>84</td></tr><tr><td>70kg</td><td>70</td><td>75</td><td>77</td><td>82</td><td>89</td><td>93</td><td>98</td></tr><tr><td>80kg</td><td>80</td><td>85</td><td>88</td><td>93</td><td>101</td><td>107</td><td>112</td></tr><tr><td>90kg</td><td>90</td><td>96</td><td>99</td><td>105</td><td>114</td><td>120</td><td>126</td></tr><tr><td>100kg</td><td>100</td><td>107</td><td>110</td><td>117</td><td>127</td><td>133</td><td>140</td></tr><tr><td>110kg</td><td>110</td><td>117</td><td>121</td><td>128</td><td>139</td><td>147</td><td>154</td></tr><tr><td>120kg</td><td>120</td><td>128</td><td>132</td><td>140</td><td>152</td><td>160</td><td>168</td></tr><tr><td>130kg</td><td>130</td><td>139</td><td>143</td><td>152</td><td>165</td><td>173</td><td>182</td></tr><tr><td>140kg</td><td>140</td><td>149</td><td>154</td><td>163</td><td>177</td><td>187</td><td>196</td></tr></tbody></table></div>
+<h2>毎回の計算を自動で</h2>
+<p>筋トレ記録アプリ「<a href="/trainingnote/">トレノート</a>」なら、記録した重量と回数から推定1RMを自動で計算し、最大重量の伸びもグラフで見られます。</p>
+<a class="cta" href="https://apps.apple.com/jp/app/id6763490818">App Store で無料ダウンロード</a>
+<script>
+const w=document.getElementById('w'),r=document.getElementById('r'),o=document.getElementById('o');
+function c(){const a=parseFloat(w.value),n=parseInt(r.value,10);o.textContent=a>0&&n>0?(n===1?a:a*(1+n/30)).toFixed(1)+'kg':'—'}
+document.getElementById('f').addEventListener('input',c);document.getElementById('f').addEventListener('submit',e=>e.preventDefault());c();
+</script>
+</main>
+<footer><a href="/trainingnote/">トレノート</a> ・ <a href="/trainingnote/1rm/">1RM計算</a> ・ <a href="/trainingnote/privacy/">プライバシーポリシー</a> ・ <a href="/">t-hum apps</a></footer>
+</body>
+</html>

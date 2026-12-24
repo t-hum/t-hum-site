@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>トレノート｜声で書ける筋トレ記録アプリ（iPhone・無料）</title>
+<meta name="description" content="ジムでの重量・回数・セット数を、声やワンタップで残せる無料の筋トレ記録アプリ。前回の記録コピー、休憩タイマー、推定1RMと成長グラフに対応。会員登録は不要です。">
+<link rel="canonical" href="https://t-hum.com/trainingnote/">
+<link rel="icon" href="/trainingnote/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="トレノート｜声で書ける筋トレ記録アプリ（iPhone・無料）">
+<meta property="og:description" content="ジムでの重量・回数・セット数を、声やワンタップで残せる無料の筋トレ記録アプリ。前回の記録コピー、休憩タイマー、推定1RMと成長グラフに対応。会員登録は不要です。">
+<meta property="og:url" content="https://t-hum.com/trainingnote/">
+<meta property="og:image" content="https://t-hum.com/trainingnote/icon.png">
+<meta name="apple-itunes-app" content="app-id=6763490818">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "トレノート", "operatingSystem": "iOS 17.0", "applicationCategory": "HealthApplication", "url": "https://t-hum.com/trainingnote/", "installUrl": "https://apps.apple.com/jp/app/id6763490818", "image": "https://t-hum.com/trainingnote/icon.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+<style>
+:root{--teal:#30b0c7;--ink:#05262d;--deep:#07323b;--paper:#fff;--rule:#cfe3e7;--sub:#48656b;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.15;margin:0;}
+h2 span{display:inline-block}
+p{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.phone{display:block;width:100%;height:auto;border:9px solid #0b0d0e;border-radius:52px;background:#0b0d0e}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:16px 30px;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+
+.hero{background:var(--teal);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;height:min(820px,100svh);min-height:640px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.brand img{width:44px;height:44px;border-radius:10px;display:block}
+.copy{display:flex;flex-direction:column;padding:28px 0 64px}
+.copy .mid{margin:auto 0}
+h1{font-size:clamp(60px,10vw,136px);line-height:1.02}
+h1 span{display:block}
+.lead{font-size:19px;font-weight:600;margin:28px 0 30px;max-width:25em}
+.note{font-size:14px;margin-top:12px}
+.hero .phone{width:min(100%,390px);justify-self:end;margin-top:72px;align-self:start}
+
+.say{padding:120px 0}
+.say h2,.rest h2,.faq h2{font-size:clamp(34px,5vw,60px)}
+.phrases{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 40px}
+.phrases button{font:inherit;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:9px 20px;cursor:pointer}
+.phrases button[aria-pressed=true]{background:var(--teal)}
+.sheet{display:grid;grid-template-columns:38% 1fr;border-block:2px solid var(--ink)}
+.sheet .name{display:flex;align-items:center;font-weight:800;white-space:nowrap;font-size:clamp(17px,3.6vw,44px);line-height:1.25;padding-right:16px;border-right:1px solid var(--rule)}
+.sheet ol{list-style:none;margin:0;padding:0;font-size:clamp(21px,4vw,46px)}
+.sheet li{display:flex;align-items:baseline;gap:.7em;padding:0 0 0 .7em;line-height:1.9;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sheet li+li{border-top:1px dashed var(--rule)}
+.sheet li i{font-style:normal;font-weight:500;font-size:.55em;color:var(--sub);width:1em}
+.sheet li:empty::before{content:"\00a0"}
+.say .after{margin-top:28px;color:var(--sub);max-width:36em}
+@media(prefers-reduced-motion:no-preference){.play li{animation:write .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms)}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+
+.grow{background:var(--deep);color:#e9f6f8;overflow:hidden}
+.grow .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:center}
+.grow .shot{height:760px;padding-top:88px}
+.grow .phone{width:min(100%,400px);border-color:#000}
+.grow h2{font-size:clamp(40px,5.6vw,70px);color:#5fd3e6}
+.grow dl{margin:36px 0 0;max-width:30em}
+.grow dt{font-weight:700;font-size:20px;margin-top:22px}
+.grow dd{margin:2px 0 0;color:#b9d6db}
+
+.rest{padding:120px 0}
+.rest .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.time{font-size:clamp(130px,24vw,300px);font-weight:800;line-height:.9;letter-spacing:-.06em;margin-left:-.05em;font-variant-numeric:tabular-nums;color:var(--teal)}
+.rest p{margin-top:20px;max-width:28em}
+
+.faq{padding:0 0 120px}
+.faq .list{margin-top:32px;border-top:2px solid var(--ink)}
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--sub)}
+details[open] summary::after{content:"－"}
+details p{padding:0 40px 24px 0;max-width:44em;color:var(--sub)}
+
+.end{background:var(--teal);padding:96px 0 40px}
+.end h2{font-size:clamp(44px,8vw,104px);margin-bottom:36px}
+footer{margin-top:88px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px}
+
+@media(max-width:760px){
+.wrap{padding:0 20px}
+.hero .wrap{grid-template-columns:1fr;gap:0;height:auto;min-height:0}
+.copy{padding:20px 0 44px}.copy .mid{margin:52px 0 0}
+h1{font-size:clamp(56px,19vw,92px)}
+.lead{font-size:17px;margin:22px 0 26px}
+.hero .phone{width:78%;margin:0 auto -62%;border-width:7px;border-radius:42px}
+.say,.rest{padding:80px 0}
+.sheet .name{padding-right:8px;letter-spacing:-.04em}
+.phrases{flex-direction:column;align-items:flex-start}
+.grow .wrap{grid-template-columns:1fr;gap:56px;padding-top:80px}
+.grow .text{order:-1}
+.grow .shot{height:470px;padding:0}
+.grow .phone{width:82%;margin:0 auto;border-width:7px;border-radius:42px}
+.rest .wrap{grid-template-columns:1fr;gap:32px}
+.time{font-size:44vw}
+.faq{padding-bottom:80px}.end{padding-top:72px}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="copy">
+<div class="brand"><img src="/trainingnote/icon.png" alt="" width="44" height="44">トレノート</div>
+<div class="mid">
+<h1><span>言えば、</span><span>書ける。</span></h1>
+<p class="lead">重量も回数も、声で残せる筋トレ記録アプリ。会員登録なしで、次のセットから使えます。</p>
+<a class="btn" href="https://apps.apple.com/jp/app/id6763490818">App Storeで無料ダウンロード</a>
+<p class="note">iPhone・iPad / iOS 17以降</p>
+</div></div>
+<img class="phone" src="/trainingnote/screen-record.png" alt="トレノートの記録画面。種目ごとに重量と回数が並び、自己ベストにPRの印が付いている" width="721" height="1568">
+</div></header>
+<main>
+<section class="say"><div class="wrap">
+<h2><span>ひとことで、</span><span>全セット。</span></h2>
+<div class="phrases" role="group" aria-label="話す例を選ぶ">
+<button type="button" aria-pressed="true" data-v="ベンチプレス,100,10,3">「ベンチプレス100キロ10回3セット」</button>
+<button type="button" aria-pressed="false" data-v="スクワット,120,5,5">「スクワット120キロ5回5セット」</button>
+<button type="button" aria-pressed="false" data-v="レッグプレス,200,12,4">「レッグプレス200キロ12回4セット」</button>
+</div>
+<div class="sheet" aria-live="polite"><div class="name" id="n">ベンチプレス</div>
+<ol id="o"><li><i>1</i>100kg × 10rep</li><li><i>2</i>100kg × 10rep</li><li><i>3</i>100kg × 10rep</li><li></li><li></li></ol></div>
+<p class="after">種目・重量・回数・セット数に分けて書き込みます。話しにくい場所では、前回と同じ内容をワンタップでコピー。</p>
+</div></section>
+<section class="grow"><div class="wrap">
+<div class="shot"><img class="phone" loading="lazy" src="/trainingnote/screen-summary.png" alt="分析画面。ボリュームの推移と種目ごとの伸びが棒グラフで表示されている" width="721" height="1568"></div>
+<div class="text"><h2><span>先月の自分に、</span><span>勝つ。</span></h2>
+<dl><dt>自己ベストにPRの印</dt><dd>最高重量や、同じ重量での最高回数を更新したセットがひと目でわかります。</dd>
+<dt>伸びをグラフで</dt><dd>最大重量とボリュームの推移を種目ごとに。</dd>
+<dt>推定1RMを自動計算</dt><dd>計算のしくみは<a href="/trainingnote/1rm/">1RM計算ツール</a>で試せます。</dd></dl></div>
+</div></section>
+<section class="rest"><div class="wrap">
+<div class="time" aria-hidden="true">1:30</div>
+<div><h2><span>休憩も、</span><span>計っておく。</span></h2><p>終わったらお知らせ。残り時間はロック画面やダイナミックアイランドにも出るので、アプリを開き直さずに次のセットへ入れます。</p></div>
+</div></section>
+<section class="faq" id="support"><div class="wrap"><h2>よくある質問</h2><div class="list">
+<details><summary>無料で使えますか？</summary><p>はい。すべての機能を無料で使えます。分析画面の下に広告を表示します。記録する画面には表示しません。</p></details>
+<details><summary>記録はどこに保存されますか？</summary><p>お使いの iPhone / iPad の中に保存されます。アプリを削除すると記録も消えるため、設定の「JSONでエクスポート」での控えをおすすめします。</p></details>
+<details><summary>機種変更のとき、記録を移せますか？</summary><p>はい。設定の「JSONでエクスポート」で書き出し、新しい端末の「JSONでインポート」で読み込めます。</p></details>
+<details><summary>音声入力はどう話せばいいですか？</summary><p>「ベンチプレス100キロ10回3セット」のように、種目・重量・回数・セット数の順に話してください。日本語に対応しています。</p></details>
+<details><summary>lbs（ポンド）で記録できますか？</summary><p>はい。設定の「重量単位」で kg と lbs を切り替えられます（入力画面の lbs 対応はバージョン 1.10.0 からです）。</p></details>
+<details><summary>お問い合わせ</summary><p>不具合やご要望は <a href="mailto:thum.development@gmail.com">thum.development@gmail.com</a> までお知らせください。</p></details>
+</div></div></section>
+</main>
+<section class="end"><div class="wrap"><h2><span>今日の</span><span>1セット目から。</span></h2>
+<a class="btn" href="https://apps.apple.com/jp/app/id6763490818">App Storeで無料ダウンロード</a>
+<footer><a href="/trainingnote/1rm/">1RM計算ツール</a><a href="/trainingnote/privacy/">プライバシーポリシー</a><a href="/">t-hum apps</a></footer>
+</div></section>
+<script>
+const b=[...document.querySelectorAll('.phrases button')],o=document.getElementById('o'),n=document.getElementById('n');
+b.forEach(x=>x.onclick=()=>{
+  b.forEach(y=>y.setAttribute('aria-pressed',y===x));
+  const [name,w,r,s]=x.dataset.v.split(',');
+  n.textContent=name;o.className='play';
+  o.innerHTML=Array.from({length:5},(_,i)=>i>=s?'<li></li>':`<li style="--i:${i}"><i>${i+1}</i>${w}kg × ${r}rep</li>`).join('');
+});
+</script>
+</body>
+</html>
